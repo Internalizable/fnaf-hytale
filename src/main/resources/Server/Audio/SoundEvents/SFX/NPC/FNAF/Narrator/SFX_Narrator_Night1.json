@@ -1,0 +1,17 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/FNAF/Narrator/Narrator_Night1.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": 1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Volume": 1,
+  "Pitch": 1,
+  "AudioCategory": "AudioCat_Inventory"
+}

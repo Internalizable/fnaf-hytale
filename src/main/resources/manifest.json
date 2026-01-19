@@ -1,0 +1,18 @@
+{
+  "Group": "Internalizable",
+  "Name": "Fnaf-Hytale",
+  "Version": "1.0.0",
+  "Description": "A complete FNAF remake for Hytale, featuring all 5 nights, custom AI, and more!",
+  "Authors": [
+    {
+      "Name": "Internalizable"
+    }
+  ],
+  "Website": "https://internalizable.dev/",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "me.internalizable.fnaf.FnafHytale",
+  "IncludesAssetPack": true
+}

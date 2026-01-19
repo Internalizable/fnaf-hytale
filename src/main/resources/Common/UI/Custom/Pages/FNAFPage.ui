@@ -1,0 +1,116 @@
+Group #MainPage {
+    Anchor: (Full: 0);
+    LayoutMode: Center;
+    Background: (Color: #000000);
+
+    // Container at native office resolution (1600x720)
+    Group #OfficeContainer {
+        Anchor: (Width: 1600, Height: 720);
+
+        // Office background - NoLight always visible as base, lights overlay on top
+        Group #OfficeNoLight    { Visible: true;  Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Office_NoLight.png");    Anchor: (Full: 0); }
+        Group #OfficeLightLeft  { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Office_LightLeft.png");  Anchor: (Bottom: 0, Right: 800, Width: 800, Height: 720); }
+        Group #OfficeLightRight { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Office_LightRight.png"); Anchor: (Bottom: 0, Left: 800, Width: 800, Height: 720); }
+
+        // Fan animation overlay (138x196)
+        Group #Fan1 { Visible: true;  Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Fan/Fan_1.png"); Anchor: (Bottom: 221, Right: 682, Width: 138, Height: 196); }
+        Group #Fan2 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Fan/Fan_2.png"); Anchor: (Bottom: 221, Right: 683, Width: 137, Height: 196); }
+        Group #Fan3 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Fan/Fan_3.png"); Anchor: (Bottom: 221, Right: 683, Width: 137, Height: 196); }
+
+        // Left light/door button container
+        Group #LeftButtonContainer {
+            Anchor: (Bottom: 274, Right: 1535, Width: 57, Height: 172);
+
+            // Light states (4 combinations of door open/closed and light on/off)
+            Group #LeftLightDoorOpenLightOff   { Visible: true;  Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Light/Left/DoorOpen_LightOff.png");   Anchor: (Full: 0); }
+            Group #LeftLightDoorOpenLightOn    { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Light/Left/DoorOpen_LightOn.png");    Anchor: (Full: 0); }
+            Group #LeftLightDoorClosedLightOff { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Light/Left/DoorClosed_LightOff.png"); Anchor: (Full: 0); }
+            Group #LeftLightDoorClosedLightOn  { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Light/Left/DoorClosed_LightOn.png");  Anchor: (Full: 0); }
+
+            // Invisible door button
+            TextButton #LeftDoorButton {
+                Anchor: (Top: 11, Left: 15, Width: 38, Height: 54);
+                Style: (
+                    Default: (Background: (Color: #00000000)),
+                    Hovered: (Background: (Color: #00000000)),
+                    Pressed: (Background: (Color: #00000000))
+                );
+            }
+
+            // Invisible light button
+            TextButton #LeftLightButton {
+                Anchor: (Top: 91, Left: 14, Width: 39, Height: 54);
+                Style: (
+                    Default: (Background: (Color: #00000000)),
+                    Hovered: (Background: (Color: #00000000)),
+                    Pressed: (Background: (Color: #00000000))
+                );
+            }
+        }
+
+        // Left door states and animation frames
+        Group #LeftDoorOpen   { Visible: false;  Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoorOpen.png");   Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoorClosed { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoorClosed.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor00 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_00.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor01 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_01.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor02 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_02.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor03 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_03.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor04 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_04.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor05 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_05.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor06 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_06.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor07 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_07.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor08 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_08.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor09 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_09.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor10 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_10.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor11 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_11.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+        Group #LeftDoor12 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Left/LeftDoor_Frame_12.png"); Anchor: (Bottom: 0, Right: 1305, Width: 223, Height: 720); }
+
+        // Right door states and animation frames
+        Group #RightDoorOpen   { Visible: false;  Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoorOpen.png");   Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoorClosed { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoorClosed.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor00 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_00.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor01 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_01.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor02 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_02.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor03 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_03.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor04 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_04.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor05 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_05.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor06 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_06.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor07 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_07.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor08 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_08.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor09 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_09.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor10 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_10.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor11 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_11.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+        Group #RightDoor12 { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Door/Right/RightDoor_Frame_12.png"); Anchor: (Bottom: 0, Left: 1305, Width: 223, Height: 720); }
+
+        // Right light/door button container
+        Group #RightButtonContainer {
+            Anchor: (Bottom: 274, Right: 26, Width: 57, Height: 173);
+
+            // Light states (4 combinations of door open/closed and light on/off)
+            Group #RightLightDoorOpenLightOff   { Visible: true;  Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Light/Right/DoorOpen_LightOff.png");   Anchor: (Full: 0); }
+            Group #RightLightDoorOpenLightOn    { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Light/Right/DoorOpen_LightOn.png");    Anchor: (Full: 0); }
+            Group #RightLightDoorClosedLightOff { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Light/Right/DoorClosed_LightOff.png"); Anchor: (Full: 0); }
+            Group #RightLightDoorClosedLightOn  { Visible: false; Background: PatchStyle(TexturePath: "../Common/FNAF/Office/Light/Right/DoorClosed_LightOn.png");  Anchor: (Full: 0); }
+
+            // Invisible door button
+            TextButton #RightDoorButton {
+                Anchor: (Top: 10, Left: 3, Width: 38, Height: 54);
+                Style: (
+                    Default: (Background: (Color: #00000000)),
+                    Hovered: (Background: (Color: #00000000)),
+                    Pressed: (Background: (Color: #00000000))
+                );
+            }
+
+            // Invisible light button
+            TextButton #RightLightButton {
+                Anchor: (Top: 90, Left: 3, Width: 39, Height: 55);
+                Style: (
+                    Default: (Background: (Color: #00000000)),
+                    Hovered: (Background: (Color: #00000000)),
+                    Pressed: (Background: (Color: #00000000))
+                );
+            }
+        }
+    }
+}
